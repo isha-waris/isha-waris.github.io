@@ -12,15 +12,15 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">404</h1>
-        <p className="text-xl text-gray-600 mb-4">Oops! Page not found</p>
-        <a href="/" className="text-blue-500 hover:text-blue-700 underline">
-          Return to Home
-        </a>
-      </div>
-    </div>
+    <main className="page flex min-h-screen flex-col items-start justify-center">
+      <h1 className="section-title">Page not found</h1>
+      <p className="mt-4 text-lg text-muted-foreground">
+        This address does not match any page on the site.
+      </p>
+      <a href="/" className="btn-primary mt-8">
+        Go to the homepage
+      </a>
+    </main>
   );
 };
 

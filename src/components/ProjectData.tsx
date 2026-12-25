@@ -1,4 +1,35 @@
-export const projectsData = [
+type ProjectDetail = {
+  id: string;
+  title: string;
+  description: string;
+  techStack: string[];
+  features: string[];
+  screenshots: string[];
+  note?: string;
+  video?: string;
+  poster?: string;
+};
+
+export const projectsData: ProjectDetail[] = [
+  {
+    id: "hsms",
+    title: "Housing Scheme Management System (HSMS)",
+    description:
+      "An enterprise system that takes housing scheme and plot applications from submission through department review, technical review and payment to final approval. As a .NET Developer at Invobyte, I built the plot application module end to end and supported the system in production.",
+    techStack: ["C#", ".NET 9", "ASP.NET Core", "Clean Architecture", "CQRS", "MediatR", "Entity Framework Core", "SQL Server", "FluentValidation", "React.js"],
+    features: [
+      "Built the plot application module end to end: domain model, business logic, handlers, database design and REST APIs",
+      "Fixed critical issues in application submission, validation, routing and regulatory approval workflows",
+      "Integrated third-party APIs for data exchange across government and regulatory workflows",
+      "Designed normalized SQL Server schemas for multi-module transactional data",
+      "Maintained React.js dashboards connected to the backend APIs",
+      "Handled deployments, releases and production support",
+    ],
+    screenshots: [],
+    note: "The source code belongs to Invobyte and its client, so it is not public.",
+    video: "/videos/hsms-demo.mp4",
+    poster: "/videos/hsms-demo-poster.jpg",
+  },
   {
     id: "techvista",
     title: "TechVista Web App",

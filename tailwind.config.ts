@@ -53,12 +53,6 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				techblue: '#007acc',
-				softwhite: '#f5f5f5',
-				darkblue: 'hsl(var(--darkblue))',
-				softblue: 'hsl(var(--soft-blue))',
-				softpurple: 'hsl(var(--soft-purple))',
-				softgray: 'hsl(var(--soft-gray))',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -99,7 +93,7 @@ export default {
 				'fade-in': 'fade-in 0.5s ease-out'
 			},
 			fontFamily: {
-				'poppins': ['Poppins', 'sans-serif']
+				'sans': ['"Schibsted Grotesk"', 'system-ui', 'sans-serif']
 			}
 		}
 	},
