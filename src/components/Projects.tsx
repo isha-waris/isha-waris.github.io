@@ -9,6 +9,7 @@ const projects = [
       "A responsive single-page app with a dashboard layout and reusable components.",
     technologies: ["React.js", "Material UI"],
     image: "/images/techvista-3.png",
+    code: "https://github.com/isha-waris/tech-vista-app",
   },
   {
     id: "taskmaster",
@@ -17,6 +18,7 @@ const projects = [
       "A REST API for managing tasks, with JWT authentication, status tracking and input validation.",
     technologies: ["ASP.NET Core", "EF Core", "SQL Server"],
     image: "/images/taskmaster-1.png",
+    code: "https://github.com/isha-waris/taskmaster-fullstack",
   },
   {
     id: "blogplatform",
@@ -95,6 +97,18 @@ const Projects = () => {
                   </span>
                 ))}
               </div>
+              {project.code && (
+                <a
+                  href={project.code}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${project.title} code on GitHub`}
+                  className="mt-3 inline-flex min-h-11 items-center gap-2 font-medium text-primary underline-offset-4 hover:underline"
+                >
+                  <Github size={18} aria-hidden="true" />
+                  View code
+                </a>
+              )}
             </article>
           ))}
         </div>

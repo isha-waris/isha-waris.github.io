@@ -6,6 +6,11 @@ const contacts = [
   },
   { label: "Phone", value: "+92 308 4138763", href: "tel:+923084138763" },
   {
+    label: "WhatsApp",
+    value: "Message me on WhatsApp",
+    href: "https://wa.me/923084138763?text=Hi%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect",
+  },
+  {
     label: "LinkedIn",
     value: "linkedin.com/in/isha-waris",
     href: "https://www.linkedin.com/in/isha-waris/",
